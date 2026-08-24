@@ -1,4 +1,4 @@
-# Shape Flash
+# Flash-4
 
 A terminal-based reflex game built in Rust. Shapes flash on screen one at a time,
 faster and in greater numbers as you progress through the levels — react with the matching arrow key
